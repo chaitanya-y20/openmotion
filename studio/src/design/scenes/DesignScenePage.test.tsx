@@ -5,6 +5,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { I18nProvider } from '../../i18n/I18n';
 import { DesignScenePage } from './DesignScenePage';
 
+Object.assign(globalThis, { IS_REACT_ACT_ENVIRONMENT: true });
+
 describe('DesignScenePage', () => {
   let container: HTMLDivElement;
   let root: Root;
